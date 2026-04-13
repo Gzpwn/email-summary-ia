@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Email Summary AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #08080d;
+      color: #f0ede8;
+      min-height: 100vh;
+      padding: 60px 24px 100px;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 40% at 50% 0%, rgba(245,200,66,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,200,66,0.1);
+      border: 1px solid rgba(245,200,66,0.2);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-size: 12px;
+      color: #f5c842;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 40px;
+      color: #f0ede8;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    h1 em { color: #f5c842; font-style: italic; }
+    .updated { font-size: 13px; color: rgba(240,237,232,0.4); margin-bottom: 48px; }
+    .divider { height: 1px; background: rgba(255,255,255,0.07); margin: 36px 0; }
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      color: #f0ede8;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: '';
+      width: 4px; height: 22px;
+      background: linear-gradient(180deg, #f5c842, #e8832a);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    p { font-size: 15px; color: rgba(240,237,232,0.65); line-height: 1.8; margin-bottom: 14px; }
+    ul { margin: 0 0 14px 20px; }
+    ul li { font-size: 15px; color: rgba(240,237,232,0.65); line-height: 1.8; margin-bottom: 6px; }
+    .highlight-box {
+      background: rgba(245,200,66,0.05);
+      border: 1px solid rgba(245,200,66,0.12);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .highlight-box p { margin: 0; color: rgba(245,200,66,0.85); font-size: 14px; }
+    .contact-box {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 20px;
+    }
+    .contact-box p { margin: 0; }
+    a { color: #f5c842; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      font-size: 12px;
+      color: rgba(240,237,232,0.3);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="badge">✉️ Email Summary AI</div>
+    <h1>Privacy <em>Policy</em></h1>
+    <div class="updated">Last updated: April 2026</div>
+
+    <div class="highlight-box">
+      <p>📌 <strong>Short version:</strong> Email Summary AI does not collect, store or share any personal data. Your API key and email content are never sent to our servers.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <h2>What is Email Summary AI?</h2>
+    <p>Email Summary AI is a Chrome extension that adds a sidebar panel to Gmail, Outlook and any webmail. It reads the visible content of email threads and uses the Anthropic API to generate instant summaries, detect pending action items, and analyze the tone of the conversation.</p>
+
+    <div class="divider"></div>
+
+    <h2>Data we collect</h2>
+    <p>Email Summary AI does <strong>not</strong> collect, store, or transmit any personal data to our servers. Specifically:</p>
+    <ul>
+      <li>We do not collect your name, email address, or any identifying information.</li>
+      <li>We do not store the content of any emails you read.</li>
+      <li>We do not log or retain any email thread content after the session ends.</li>
+      <li>We do not use analytics or tracking tools of any kind.</li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <h2>Email content processing</h2>
+    <p>When you click "Summarize this email", the extension reads the visible text of the current email thread. This text is sent <strong>directly from your browser to the Anthropic API</strong> using your API key. It is never routed through our servers.</p>
+    <p>No email content is stored after the summary is generated. Each summary is generated fresh and discarded when you close the tab or navigate away.</p>
+
+    <div class="divider"></div>
+
+    <h2>Your Anthropic API Key</h2>
+    <p>To use the extension, you must provide your own Anthropic API key. This key is:</p>
+    <ul>
+      <li>Stored <strong>locally on your device</strong> using Chrome's built-in storage API.</li>
+      <li>Never sent to our servers — only used to make direct requests to the Anthropic API.</li>
+      <li>Never shared with any third party other than Anthropic.</li>
+    </ul>
+    <p>You can delete your API key at any time by removing the extension or clearing its local storage.</p>
+
+    <div class="divider"></div>
+
+    <h2>How the extension works</h2>
+    <p>When you click the ✉ AI button, the extension:</p>
+    <ul>
+      <li>Reads the visible text of the current email thread from the page.</li>
+      <li>Sends that text directly to the Anthropic API using your API key.</li>
+      <li>Displays the summary, action items and tone analysis in the sidebar.</li>
+    </ul>
+    <p>No data is stored after the session ends. No data passes through our servers at any point.</p>
+
+    <div class="divider"></div>
+
+    <h2>Third-party services</h2>
+    <p>The extension communicates with the <strong>Anthropic API</strong> (api.anthropic.com) to generate email summaries. Your use of the Anthropic API is subject to <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic's Privacy Policy</a>.</p>
+    <p>We have no affiliation with Gmail, Outlook or any other email provider. The extension simply reads publicly visible page content within your browser session.</p>
+
+    <div class="divider"></div>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date. Continued use of the extension after changes constitutes acceptance of the new policy.</p>
+
+    <div class="divider"></div>
+
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>If you have any questions about this Privacy Policy, you can contact us at: <a href="mailto:ikerpg2112@gmail.com">ikerpg2112@gmail.com</a></p>
+    </div>
+
+    <div class="footer">
+      © 2026 Email Summary AI · All rights reserved
+    </div>
+
+  </div>
+</body>
+</html>
